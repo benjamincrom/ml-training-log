@@ -1,0 +1,14 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+block1/data/raw/
+block1/week00/
+block1/data/raw/
+block1/data/clean/
+
+# Virtual environments
+.venv

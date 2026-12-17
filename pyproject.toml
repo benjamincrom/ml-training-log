@@ -1,0 +1,27 @@
+[project]
+name = "ml-training-log"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Benjamin Crom", email = "benjamincrom@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "empiricaldist>=0.10.0",
+    "jupyterlab>=4.7.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.10.0",
+    "scipy>=1.18.1",
+    "seaborn>=0.13.2",
+    "statsmodels>=0.15.0",
+]
+
+[project.scripts]
+ml-training-log = "ml_training_log:main"
+
+[build-system]
+requires = ["uv_build>=0.13.17,<0.14.0"]
+build-backend = "uv_build"
